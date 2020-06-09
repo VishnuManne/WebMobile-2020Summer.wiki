@@ -83,9 +83,13 @@ Vishnu vardhan reddy Manne
  
 * We can observe that both the folders 'Source' and 'Documentation' in local repository and remote repository are in sync.
 
+* Source Folder:
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/10.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/10-1.PNG)
+
+* Destination Folder:
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Documentation/10-2.PNG)
 
