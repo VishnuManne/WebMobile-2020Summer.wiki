@@ -51,11 +51,15 @@ div, span, block and inline elements.
 
 ### Source Code:
 
+* The source code provided in the class is as shown below:
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/4.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/4-1.PNG)
 
 ### Output:
+
+* The below image is the output when i run the source code provided in the class:
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/4-3.PNG)
 
