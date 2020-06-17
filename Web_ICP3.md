@@ -17,6 +17,11 @@ Vishnu vardhan reddy Manne
 
 ### Source Code:
 
+* I have build the rock-paper-scissors game using javascript with UI. Firstly, i have created index.html file that contains the images to be shown on the webpage and it has reference(call) to style sheet and javasript file.
+* The style.css file is used to style the webpage like aligning the photos of rock, paper and scissors.
+* In javascript file i have used random number generator function and based on the number generated i have categorized them: If the number is less than 1 then the computer choice will be "rock", if the number is between 2 and 3 then the computer choice will be "paper" else the computer choice will be "scissor".
+* Then i have compared our choice which can be obtained by using getElementById function with the computer choice based on which the result will be displayed like whether we win,lose or a draw.
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1-1.PNG)
@@ -28,6 +33,8 @@ Vishnu vardhan reddy Manne
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1-4.PNG)
 
 ### Output:
+
+* The following is the UI and the corresponding outputs of the Rock-Paper-Scissors game.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/11.PNG)
 
@@ -50,11 +57,7 @@ Vishnu vardhan reddy Manne
 
 ### Source Code:
 
-* I have build the rock-paper-scissors game using javascript with UI. Firstly, i have created index.html file that contains the images to be shown on the webpage and it has reference(call) to style sheets and javasript file.
-* The style.css file consists of styling of the webpage like aligning the photos of rock, paper and scissors.
-* In javascript file i have used random number generator function and based on the number generated i have categorized them: If the number is less than 1 then the computer choice will be "rock", if the number is between 2 and 3 then the computer choice will be "paper" else the computer choice will be "scissor".
-* Then i have compared our choice with the computer choice based on which the result will be displayed like whether we win,lose or a draw.
-
+* 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2-1.PNG)
@@ -66,3 +69,5 @@ Vishnu vardhan reddy Manne
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/222.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2222.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/ll.PNG)
