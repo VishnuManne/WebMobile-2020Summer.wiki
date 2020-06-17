@@ -58,7 +58,7 @@ Vishnu vardhan reddy Manne
 ### Source Code:
 
 * I have created a responsive webpage using bootstrap and below is how the interface looks like
-* The page is responsive when i increase or decrease the screen size.
+* The page is responsive when i increase or decrease the screen size and there is a vertical bar on the right side to scroll down to view the complete contents of the web page.
 * I have updated the images in place of place holder images and updated my name and profession on the webpage.
 * I have added 3 images for my projects with their respective GitHub Links as a part of the Responsive web page.
 
