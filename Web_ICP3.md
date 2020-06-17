@@ -76,4 +76,4 @@ Vishnu vardhan reddy Manne
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2222.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/ll.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/pa.PNG)
