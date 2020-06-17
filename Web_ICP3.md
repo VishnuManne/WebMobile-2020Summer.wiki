@@ -57,12 +57,18 @@ Vishnu vardhan reddy Manne
 
 ### Source Code:
 
-* 
+* I have created a responsive webpage using bootstrap and below is how the interface looks like
+* The page is responsive when i increase or decrease the screen size.
+* I have updated the images in place of place holder images and updated my name and profession on the webpage.
+* I have added 3 images for my projects with their respective GitHub Links as a part of the Responsive web page.
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/2-1.PNG)
 
 ### Output:
+
+* The following is the UI and the corresponding outputs of the Responsive web page :
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/22.PNG)
 
