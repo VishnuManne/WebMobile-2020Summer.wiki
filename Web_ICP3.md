@@ -8,6 +8,12 @@ Vishnu vardhan reddy Manne
 16290738
 
 # In Class Programming (ICP):
+
+## Rock-Paper-Scissors Task:
+a. Build the game of rock paper scissors using JavaScript,
+b. Abasic UIwill be necessary
+c. Hint: You can use a randomnumber generatorand conditional statementsto build the application(by comparing the numbers)
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1.PNG)
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1-1.PNG)
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP3/Screenshots/1-2.PNG)
