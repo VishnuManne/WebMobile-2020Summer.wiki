@@ -30,6 +30,10 @@ MongoDB, Express.js, Node.jsand MEAN stack
 
 * I have updated the book-edit.html and book-edit.ts components so that book details can be edited and deleted.
 
+* Then i have started the MongoDB server and installed the node modules and started the node server. The web page can be seen on localhost 3000 port.
+
+* Finnaly, i have changed the UI for the library management system application.
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/bo-1.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/bo-2.PNG)
@@ -61,6 +65,8 @@ MongoDB, Express.js, Node.jsand MEAN stack
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/boe-4.PNG)
 
 ### Outputs:
+
+* The following are the output screenshots for the Library management system application.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/o1.PNG)
 
