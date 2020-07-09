@@ -97,7 +97,8 @@ e. When clicked on 'LOGOUT' button, the screen should navigate to login screen
 
 * I have also tested the application on Android device and below is the screenshot of the application.
 
+* The Application is working perfectly on both emulator and the physical Android device.
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/111.jpeg)
 
-* The Application is working perfectly on both emulator and the physical Android device.
 
