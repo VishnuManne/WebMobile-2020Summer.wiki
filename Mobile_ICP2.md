@@ -83,16 +83,22 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/19.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/21.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/22.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/23.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/24.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/25.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/26.PNG)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/27.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/28.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/29.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/30.PNG)
