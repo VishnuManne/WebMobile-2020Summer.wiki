@@ -33,7 +33,7 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 * One of the empty activity created is used for Welcome page(Homepage.java,home_page.xml), order page(orderpage.java.order_page.xml) and the other one is used for Summary page(summary.java, activity_summary.xml).
 
-* In both the xml files : activity_main.xml, activity_home_page.xml i have performed drag and drop of the required fields(example: username,password,login,logout) into the layout that are to be displayed on the Mobile Application into the layout and constrained them so that all the fields are properly aligned on the application.
+* In all the xml files : i have performed drag and drop of the required fields(example: customer name,buttons,checkbox,radiobuttons) into the layout that are to be displayed on the Mobile Application into the layout and constrained them so that all the fields are properly aligned on the application.
 
 * The below is the welcome page code for the application which consist of a button called 'order now'. when we click on that button it will redirect to another page that contains the pizza menu.
 
@@ -43,7 +43,13 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/3.PNG)
 
-* The below is the piuzza menu code which is present in orderpage.java
+* The below is the pizza menu code which is present in orderpage.java. First i have created some variables to be used in the application and then i have checked whether the customer name field is empty or not. If it is empty and when the customer clicks on 'order' or 'summary' buttons then a text message will be displayed asking to fill the customer name field.
+
+* Then i have calculated the price for the pizza based on the toppings selected by the customer and displayed all the details in an email which can be sent to the customer when the order button is clicked on the Pizza menu page. I have used an implicit intent for the Email functionality when clicked on order button.
+
+* I have also added the quantity option to increase or decrease the number of pizza's and the size of the pizza(small,medium and large).
+
+* When the user clicks on summary button it will provide all the customer preferences for making the pizza in a fresh page of the application.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/4.PNG)
 
@@ -76,5 +82,17 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/18.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/19.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
