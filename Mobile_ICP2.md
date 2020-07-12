@@ -81,6 +81,10 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/18.PNG)
 
+* When the summary button in the orderpage.java is clicked then it will be redirected to the below code(summary.java). 
+
+* It will display the customer preferences and a button 'go to order' button. When we press on go to order button it will again redirect to the main page(orderpage.java). 
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/19.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
