@@ -91,13 +91,22 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/21.PNG)
 
+* The below is the strings.xml which contains the text to be displayed as content in the Email
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/22.PNG)
 
+* The below is the Manifest.xml file which contains the app label.
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/23.PNG)
+
+* The below is the code to create increase and decrease buttons and add styling to them.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/24.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/25.PNG)
+
+### Outputs:
+
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/26.PNG)
 
