@@ -19,7 +19,7 @@ a.The main activity should look as below (make suitable changes for pizza orderi
 
 b.Add two more options for the toppings.
 
-c.Create the 'ORDER' and 'SUMMARY' buttons besideto each other.
+c.Create the 'ORDER' and 'SUMMARY' buttons beside to each other.
 
 d.When clicked on 'SUMMARY' button, the summary should display in a new activity in a List Viewe.When clicked on 'GO TO ORDER' button, the screen should navigate back to order screen
 
@@ -83,6 +83,8 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/19.PNG)
 
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/20.PNG)
+
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/21.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/22.PNG)
@@ -100,5 +102,3 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/28.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/29.PNG)
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/30.PNG)
