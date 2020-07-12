@@ -107,6 +107,7 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 ### Outputs:
 
+* The below are the output screenshots for the application.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/26.PNG)
 
@@ -115,3 +116,9 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/28.PNG)
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/29.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/30.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/31.PNG)
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/32.PNG)
