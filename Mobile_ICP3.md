@@ -1,4 +1,4 @@
-# Mobile_Lesson3: Developing earthquake information application for android
+# Mobile_Lesson3: Developing earthquake information application.
 
 ## Name:
 Vishnu vardhan reddy Manne
