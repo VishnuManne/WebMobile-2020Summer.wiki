@@ -1,5 +1,4 @@
-# Mobile_Lesson3: Developing earthquake information application.
-
+# Mobile_Lesson4: Accessing the hardware components of the Androidsystem
 ## Name:
 Vishnu vardhan reddy Manne
 
