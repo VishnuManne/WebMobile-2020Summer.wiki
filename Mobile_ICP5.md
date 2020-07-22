@@ -1,4 +1,4 @@
-# Mobile_Lesson5: Working with SQLite and Firebase\
+# Mobile_Lesson5: Working with SQLite and Firebase
 
 ## Name:
 Vishnu vardhan reddy Manne
