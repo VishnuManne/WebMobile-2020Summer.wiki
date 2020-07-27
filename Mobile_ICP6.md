@@ -1,4 +1,4 @@
-# Mobile_Lesson5: Speech to Text and Text to Speech
+# Mobile_Lesson6: Speech to Text and Text to Speech
 
 ## Name:
 Vishnu vardhan reddy Manne
@@ -57,43 +57,48 @@ Once we receive a message from the assistant(application) we need to reply back 
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/10.jpg)
 
-5.Then the user clicks on the mic button to say, "My name is" +<your name>
+* Then the user clicks on the mic button to say, "My name is" +<your name>. Also, show the name on the screen 
 
+When the assistant asks for the user name the user need to reply back with his name by using the mic button. And also the name of the user is extracted from the user's reply and saved it as editor level. And the user name is displayed on the screen
 
-6.Extract the name of the user and then save it as editor level.
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/11.jpg)
 
-7.Also, show the name on the screen 
+* When the user asks the following questions, appropriate answers should be given:
 
-8.When the user asks the following questions, appropriate answers should be given:
+We were asked to implement any three of the below operations. I have implemented all of them.
 
 **Question:** I am not feeling good. What should I do?
 
 **Answer:** I can understand. Please tell your symptoms in short.
 
+When the user says I'm not feeling good then the assistant will reply back with a message as :I can understand. Please tell your symptoms in short.
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/12.jpg)
+
 **Question:** Thank you, my Medical Assistant
 
 **Answer:** Thank you too + <user name>+ Take care
+
+When the user says Thank you then the assistant will reply back with thank you too along with our name as shown below.
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/15.jpg)
 
 **Question:** What time is it?
 
 **Answer:** The time is +<current time>
 
+When the users asks what time is it then the assistant will reply back with the current time.
+
+![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/14.jpg)
+
 **Question:** What medicines should I take?
 
 **Answer:** I think you have a fever. Please take this medicine.
 
-
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/10.jpg)
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/11.jpg)
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/12.jpg)
+When the user asks what medicines should i take then the assistant will reply back as: I think you have a fever. Please take this medicine.
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/13.jpg)
 
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/14.jpg)
-
-![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/15.jpg)
+I have also added an Icon to the application as shown below:
 
 ![](https://github.com/VishnuManne/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/8.png)
