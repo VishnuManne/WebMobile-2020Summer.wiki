@@ -12,7 +12,7 @@ Vishnu vardhan reddy Manne
 ## Lesson Overview:
 In this lesson, we are going to discussspeech to text and text to speech applications.
 
-## Programming Elements:
+## Programming Element:
 Speech to Text and Text to Speech
 
 ## In Class Programming(ICP):
